@@ -9,4 +9,12 @@
     "allow_concurrent_runs": false,
     "reveal": "always"
   },
+  {
+    "label": "Run Current Java File",
+    "command": "java",
+    "args": ["$ZED_FILE"],
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  }
 ]

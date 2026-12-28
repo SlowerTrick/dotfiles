@@ -31,40 +31,40 @@ add_newline = true
 palette = "normal"
 
 [palettes.normal]
-arrow = "#e7c26c" # C1
-os = "#e7c26c" # C1
-os_admin = "#3f2e00" # C2
-text_color = "#17130b" # C6
-directory = "#3f2e00" # C2
-text_light = "#e7c26c" # C1
-time = "#afcfab" # C9
-duration = "#231f17" #C4
+arrow = "#bec2ff" # C1
+os = "#bec2ff" # C1
+os_admin = "#262b61" # C2
+text_color = "#131318" # C6
+directory = "#262b61" # C2
+text_light = "#bec2ff" # C1
+time = "#e7b9d5" # C9
+duration = "#1f1f25" #C4
 
 # Cores dos módulos sincronizadas com a paleta
-git = "#afcfab"
-git_status = "#324d32"
+git = "#e7b9d5"
+git_status = "#5e3c53"
 
-node = "#e7c26c"
+node = "#bec2ff"
 
-python = "#d7c5a0"
-rust = "#f4e0bb"
+python = "#c5c4dd"
+rust = "#e1e0f9"
 
-java = "#afcfab"
-scala = "#cbebc6"
+java = "#e7b9d5"
+scala = "#ffd7ee"
 
-c = "#2e2921"
-zig = "#39342b"
+c = "#2a292f"
+zig = "#34343a"
 
-dart = "#5a4300"
-swift = "#52452a"
+dart = "#3d4279"
+swift = "#444559"
 
 ruby = "#ffb4ab"
-elixir = "#324d32"
+elixir = "#5e3c53"
 
-lua = "#e7c26c"
-julia = "#d7c5a0"
+lua = "#bec2ff"
+julia = "#c5c4dd"
 
-crystal = "#231f17"
+crystal = "#1f1f25"
 
 [username]
 style_user = 'os'

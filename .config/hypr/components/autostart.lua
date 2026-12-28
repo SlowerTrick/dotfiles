@@ -11,4 +11,5 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("wl-paste --type image --watch cliphist store") -- Persistent Clipboard
     hl.exec_cmd("wl-clip-persist --clipboard regular") -- Clipboard Manager Setup
     hl.exec_cmd("pika-backup-monitor") -- Backup Daemon
+    hl.exec_cmd("sh -c 'sleep 10 && exec easyeffects --hide-window --service-mode'") -- Audio Effects Service (10s delay for tray)
 end)

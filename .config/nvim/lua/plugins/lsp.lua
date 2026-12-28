@@ -75,5 +75,38 @@ return {
             },
         },
     },
+    {
+        "folke/noice.nvim",
+        optional = true,
+        opts = function(_, opts)
+            opts.routes = opts.routes or {}
+            vim.list_extend(opts.routes, {
+                {
+                    filter = {
+                        event = "lsp",
+                        kind = "progress",
+                        cond = function(message)
+                            local client = vim.tbl_get(message.opts, "progress", "client")
+                            local title = vim.tbl_get(message.opts, "progress", "title") or ""
+                            return client == "jdtls"
+                                and (
+                                    title:find("Validate documents", 1, true) ~= nil
+                                    or title:find("Publish Diagnostics", 1, true) ~= nil
+                                    or title:find("Refresh Diagnostics", 1, true) ~= nil
+                                )
+                        end,
+                    },
+                    opts = { skip = true },
+                },
+                {
+                    filter = {
+                        event = "lsp",
+                        kind = "progress",
+                        find = "Validate documents",
+                    },
+                    opts = { skip = true },
+                },
+            })
+        end,
+    },
 }
-

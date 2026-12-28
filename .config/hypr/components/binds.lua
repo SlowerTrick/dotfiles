@@ -4,7 +4,7 @@
 
 local terminal = "kitty"
 local browser = "zen-browser"
-local fileManager = "dolphin"
+local fileManager = "luciole"
 
 -------------------
 --- KEYBINDINGS ---
@@ -21,11 +21,12 @@ hl.bind(mainMod .. " + " .. "B", hl.dsp.exec_cmd(browser), { desc = "Browser" })
 hl.bind("CTRL" .. " + " .. "SPACE", hl.dsp.exec_cmd("noctalia msg panel-toggle launcher"), { desc = "Launcher" })
 hl.bind(mainMod .. " + " .. "SHIFT" .. " + " .. "COMMA", hl.dsp.exec_cmd("noctalia msg panel-toggle control-center"), { desc = "Control Center" })
 hl.bind(mainMod .. " + " .. "SHIFT" .. " + " .. "PERIOD", hl.dsp.exec_cmd("noctalia msg settings-toggle"), { desc = "Settings" })
+hl.bind(mainMod .. " + " .. "SHIFT" .. " + " .. "D", hl.dsp.exec_cmd("noctalia msg plugin alok-debnath/shelf:service all toggle"), { desc = "Drop Files"})
+hl.bind(mainMod .. " + " .. "SHIFT" .. " + " .. "A", hl.dsp.exec_cmd("noctalia msg panel-toggle noctalia/notes:panel"), { desc = "Notes" })
 hl.bind("ALT" .. " + " .. "TAB", hl.dsp.exec_cmd("noctalia msg window-switcher"), { desc = "Window Switcher" })
 hl.bind(mainMod .. " + " .. "home", hl.dsp.exec_cmd("noctalia msg panel-toggle session"), { desc = "Lock Screen" })
 hl.bind(mainMod .. " + " .. "CTRL" .. " + " .. "C", hl.dsp.exec_cmd("noctalia msg panel-toggle clipboard"), { desc = "Clipboard" })
 hl.bind(mainMod .. " + " .. "CTRL" .. " + " .. "E", hl.dsp.exec_cmd("noctalia msg panel-toggle launcher /emo"), { desc = "Emoji" })
-hl.bind(mainMod .. " + " .. "CTRL" .. " + " .. "G", hl.dsp.exec_cmd("noctalia msg panel-toggle noctalia/notes:panel"), { desc = "Notes" })
 hl.bind(mainMod .. " + " .. "CTRL" .. " + " .. "W", hl.dsp.exec_cmd("noctalia msg panel-toggle wallpaper"), { desc = "Wallpaper Selector" })
 hl.bind(mainMod .. " + " .. "CTRL" .. " + " .. "R", hl.dsp.exec_cmd("noctalia msg wallpaper-random"), { desc = "Randomize Wallpaper" })
 hl.bind(mainMod .. " + " .. "SLASH", hl.dsp.exec_cmd("noctalia msg panel-toggle blackbartblues/keymap:panel"), { desc = "Keybinds Cheat Sheet" })
@@ -39,6 +40,7 @@ hl.bind(mainMod .. " + " .. "T", hl.dsp.exec_cmd("kitty --class floatterm"), { d
 -- 3. Toolkit
 
 hl.bind("PRINT", hl.dsp.exec_cmd("flock -n /tmp/hyprshot.lock noctalia msg screenshot-region"), { desc = "Screenshot/Print" })
+hl.bind("CTRL" .. "+" .. "PRINT", hl.dsp.exec_cmd("flock -n /tmp/hyprshot.lock noctalia msg screenshot-region"), { desc = "Screenshot/Print" })
 hl.bind(mainMod .. " + " .. "PRINT", hl.dsp.exec_cmd("noctalia msg plugin alexander/screen-toolkit:service all toggle"), { desc = "Toggle Toolkit" })
 hl.bind(mainMod .. " + " .. "CTRL" .. " + " .. "PRINT", hl.dsp.exec_cmd("noctalia msg panel-toggle oldirtty/color_picker:panel"), { desc = "Toggle Color Picker" })
 

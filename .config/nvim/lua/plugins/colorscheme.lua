@@ -43,16 +43,16 @@ return {
         },
     },
 
-    {
-        "LazyVim/LazyVim",
-
-        opts = {
-            colorscheme = "tokyonight",
-        },
-        -- init = function()
-        --     require("config.theme").setup()
-        -- end,
-    },
+    -- {
+    --     "LazyVim/LazyVim",
+    --
+    --     opts = {
+    --         colorscheme = "tokyonight",
+    --     },
+    --     -- init = function()
+    --     --     require("config.theme").setup()
+    --     -- end,
+    -- },
     -- {
     --     "baliestri/aura-theme",
     --     lazy = false,

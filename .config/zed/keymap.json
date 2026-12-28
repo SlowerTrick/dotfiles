@@ -59,6 +59,8 @@
       // Run task
       "space t t": "task::Spawn",
       "space t r": "task::Rerun",
+      "space t j": ["task::Spawn", { "task_name": "Run Current Java File" }],
+      "space t p": ["task::Spawn", { "task_name": "Run Current Python File" }],
 
       // Delete without overriding default register (black hole "_ equivalent)
       "x": ["workspace::SendKeystrokes", "\" _ x"],

@@ -73,7 +73,7 @@ hl.window_rule({
 hl.window_rule({
     name  = "float-class",
     match = {
-        class = "^(org.kde.dolphin|xdg-desktop-portal-gtk|org.kde.kcalc)$",
+        class = "^(org.kde.dolphin|dev.noctalia.luciole|xdg-desktop-portal-gtk|org.kde.kcalc)$",
     },
     float = true,
     size = { 1000, 700 },
@@ -130,5 +130,27 @@ hl.window_rule({
     },
     float  = true,
     size   = { 900, 600 },
+    center = 1,
+})
+
+hl.window_rule({
+    name  = "little-zen-float",
+    match = {
+        class         = "^zen$",
+        initial_title = ".*Little Zen$",
+    },
+    float  = true,
+    size   = { 900, 600 },
+    center = 1,
+})
+
+-- Anki: manter janela principal em tile e abrir popups/diálogos flutuantes
+hl.window_rule({
+    name  = "anki-popups-float",
+    match = {
+        class = "^([Aa]nki)$",
+        title = "negative:^(.* - )?Anki$",
+    },
+    float  = true,
     center = 1,
 })

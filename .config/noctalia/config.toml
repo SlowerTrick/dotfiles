@@ -179,7 +179,6 @@ enabled = [
     "yuuto/arch-updater",
     "kenn/keybind-cheatsheet",
     "thepunkoff/pomodoro",
-    "weinguyen/procmon",
     "alexander/screen-toolkit"
 ]
 
@@ -271,6 +270,10 @@ wallpaper_scheme = "m3-tonal-spot"
     [theme.templates]
     builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "qt" ]
     community_ids = [ "yazi" ]
+
+        [theme.templates.user.luciole]
+        input_path = "/usr/share/luciole/templates/colors.toml"
+        output_path = "$XDG_CONFIG_HOME/luciole/colors.toml"
 
 [wallpaper]
 directory = "/home/slower/Pictures/Wallpapers"
